@@ -1,0 +1,59 @@
+23:56:43.394 [main] INFO  TestCases.TC_01_SparkleLogin - Clicked on Login button
+23:56:51.017 [main] INFO  TestCases.TC_01_SparkleLogin - Clicked on NPI Image
+23:56:51.018 [main] INFO  TestCases.TC_01_SparkleLogin - ***** Finished TC_004_SparkleLogin *****
+10:37:10.106 [main] INFO  TestCases.TC_01_SparkleLogin - Running tests on OS: windows
+10:37:10.112 [main] INFO  TestCases.TC_01_SparkleLogin - Running tests on Browser: chrome
+10:38:01.584 [main] INFO  TestCases.TC_01_SparkleLogin - ***** Starting TC_004_SparkleLogin *****
+10:38:01.989 [main] INFO  TestCases.TC_01_SparkleLogin - Entered Username
+10:38:02.091 [main] INFO  TestCases.TC_01_SparkleLogin - Entered Password
+10:38:02.287 [main] INFO  TestCases.TC_01_SparkleLogin - Clicked on Login button
+10:38:05.515 [main] INFO  TestCases.TC_01_SparkleLogin - Running tests on OS: windows
+10:38:05.518 [main] INFO  TestCases.TC_01_SparkleLogin - Running tests on Browser: chrome
+10:38:06.674 [main] INFO  TestCases.TC_01_SparkleLogin - Clicked on NPI Image
+10:38:06.674 [main] INFO  TestCases.TC_01_SparkleLogin - ***** Finished TC_004_SparkleLogin *****
+10:38:10.006 [main] INFO  TestCases.TC_01_SparkleLogin - ***** Starting TC_004_SparkleLogin *****
+10:38:10.132 [main] INFO  TestCases.TC_01_SparkleLogin - Entered Username
+10:38:10.229 [main] INFO  TestCases.TC_01_SparkleLogin - Entered Password
+10:38:10.307 [main] INFO  TestCases.TC_01_SparkleLogin - Clicked on Login button
+10:38:12.978 [main] INFO  TestCases.TC_01_SparkleLogin - Clicked on NPI Image
+10:38:12.979 [main] INFO  TestCases.TC_01_SparkleLogin - ***** Finished TC_004_SparkleLogin *****
+14:48:08.484 [main] INFO  TestCases.TC_01_SparkleLogin - Running tests on OS: windows
+14:48:08.490 [main] INFO  TestCases.TC_01_SparkleLogin - Running tests on Browser: chrome
+14:48:15.810 [main] INFO  TestCases.TC_01_SparkleLogin - ***** Starting TC_004_SparkleLogin *****
+14:48:15.936 [main] INFO  TestCases.TC_01_SparkleLogin - Entered Username
+14:48:16.001 [main] INFO  TestCases.TC_01_SparkleLogin - Entered Password
+14:48:16.069 [main] INFO  TestCases.TC_01_SparkleLogin - Clicked on Login button
+14:48:20.371 [main] INFO  TestCases.TC_01_SparkleLogin - Clicked on NPI Image
+14:48:20.371 [main] INFO  TestCases.TC_01_SparkleLogin - ***** Finished TC_004_SparkleLogin *****
+14:54:56.062 [main] INFO  TestCases.TC_01_SparkleLogin - Running tests on OS: windows
+14:54:56.066 [main] INFO  TestCases.TC_01_SparkleLogin - Running tests on Browser: chrome
+14:54:59.814 [main] INFO  TestCases.TC_01_SparkleLogin - ***** Starting TC_004_SparkleLogin *****
+14:55:00.084 [main] INFO  TestCases.TC_01_SparkleLogin - Entered Username
+14:55:00.161 [main] INFO  TestCases.TC_01_SparkleLogin - Entered Password
+14:55:00.269 [main] INFO  TestCases.TC_01_SparkleLogin - Clicked on Login button
+14:55:03.574 [main] INFO  TestCases.TC_01_SparkleLogin - Clicked on NPI Image
+14:55:03.575 [main] INFO  TestCases.TC_01_SparkleLogin - ***** Finished TC_004_SparkleLogin *****
+15:23:08.711 [main] INFO  TestCases.TC_02_SiteMaster - Running tests on OS: windows
+15:23:08.717 [main] INFO  TestCases.TC_02_SiteMaster - Running tests on Browser: chrome
+15:23:44.957 [main] INFO  TestCases.TC_02_SiteMaster - Running tests on OS: windows
+15:23:44.960 [main] INFO  TestCases.TC_02_SiteMaster - Running tests on Browser: chrome
+15:23:52.789 [main] INFO  TestCases.TC_02_SiteMaster - ****TC_02_SiteMaster*****
+15:23:54.817 [main] INFO  TestCases.TC_02_SiteMaster - Clicked on Title Menu
+15:30:31.595 [main] INFO  TestCases.TC_02_SiteMaster - Running tests on OS: windows
+15:30:31.598 [main] INFO  TestCases.TC_02_SiteMaster - Running tests on Browser: chrome
+15:30:39.136 [main] INFO  TestCases.TC_02_SiteMaster - ****TC_02_SiteMaster*****
+15:30:39.599 [main] INFO  TestCases.TC_02_SiteMaster - Clicked on Title Menu
+15:34:54.807 [main] INFO  TestCases.TC_02_SiteMaster - Running tests on OS: windows
+15:34:54.815 [main] INFO  TestCases.TC_02_SiteMaster - Running tests on Browser: chrome
+15:35:03.274 [main] INFO  TestCases.TC_02_SiteMaster - ****TC_02_SiteMaster*****
+15:35:03.747 [main] INFO  TestCases.TC_02_SiteMaster - Clicked on Title Menu
+15:36:05.436 [main] INFO  TestCases.TC_02_SiteMaster - Running tests on OS: windows
+15:36:05.440 [main] INFO  TestCases.TC_02_SiteMaster - Running tests on Browser: chrome
+15:36:13.653 [main] INFO  TestCases.TC_02_SiteMaster - ****TC_02_SiteMaster*****
+15:36:14.115 [main] INFO  TestCases.TC_02_SiteMaster - Clicked on Title Menu
+15:41:01.096 [main] INFO  TestCases.TC_02_SiteMaster - Running tests on OS: windows
+15:41:01.100 [main] INFO  TestCases.TC_02_SiteMaster - Running tests on Browser: chrome
+15:41:09.326 [main] INFO  TestCases.TC_02_SiteMaster - ****TC_02_SiteMaster*****
+15:41:09.841 [main] INFO  TestCases.TC_02_SiteMaster - Clicked on Title Menu
+16:38:26.598 [main] INFO  TestCases.TC_02_SiteMaster - Running tests on OS: windows
+16:38:26.600 [main] INFO  TestCases.TC_02_SiteMaster - Running tests on Browser: chrome

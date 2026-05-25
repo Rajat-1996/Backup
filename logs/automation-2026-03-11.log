@@ -1,0 +1,53 @@
+15:29:47.608 [main] INFO  TestCases.TC_05_RePortFormatSection2 - Launching the ReportFormatSection2
+15:29:47.626 [main] INFO  TestCases.TC_05_RePortFormatSection2 - Open ReportFormatSection
+15:33:32.499 [main] INFO  TestCases.TC_05_RePortFormatSection2 - Running tests on OS: windows
+15:33:32.502 [main] INFO  TestCases.TC_05_RePortFormatSection2 - Running tests on Browser: chrome
+15:33:39.108 [main] INFO  TestCases.TC_05_RePortFormatSection2 - Launching the ReportFormatSection2
+15:33:39.114 [main] INFO  TestCases.TC_05_RePortFormatSection2 - Open ReportFormatSection
+15:42:32.944 [main] INFO  TestCases.TC_05_RePortFormatSection2 - Running tests on OS: windows
+15:42:32.947 [main] INFO  TestCases.TC_05_RePortFormatSection2 - Running tests on Browser: chrome
+15:42:39.661 [main] INFO  TestCases.TC_05_RePortFormatSection2 - Launching the ReportFormatSection2
+15:42:39.664 [main] INFO  TestCases.TC_05_RePortFormatSection2 - Open ReportFormatSection
+15:43:32.255 [main] INFO  TestCases.TC_05_RePortFormatSection2 - Running tests on OS: windows
+15:43:32.257 [main] INFO  TestCases.TC_05_RePortFormatSection2 - Running tests on Browser: chrome
+15:43:40.912 [main] INFO  TestCases.TC_05_RePortFormatSection2 - Launching the ReportFormatSection2
+15:43:40.918 [main] INFO  TestCases.TC_05_RePortFormatSection2 - Open ReportFormatSection
+15:45:58.840 [main] INFO  TestCases.TC_05_RePortFormatSection2 - Running tests on OS: windows
+15:45:58.844 [main] INFO  TestCases.TC_05_RePortFormatSection2 - Running tests on Browser: chrome
+15:46:05.626 [main] INFO  TestCases.TC_05_RePortFormatSection2 - Launching the ReportFormatSection2
+15:46:05.635 [main] INFO  TestCases.TC_05_RePortFormatSection2 - Open ReportFormatSection
+15:50:05.957 [main] INFO  TestCases.TC_05_RePortFormatSection2 - Running tests on OS: windows
+15:50:05.959 [main] INFO  TestCases.TC_05_RePortFormatSection2 - Running tests on Browser: chrome
+15:50:12.518 [main] INFO  TestCases.TC_05_RePortFormatSection2 - Launching the ReportFormatSection2
+15:50:12.523 [main] INFO  TestCases.TC_05_RePortFormatSection2 - Open ReportFormatSection
+16:55:03.158 [main] INFO  TestCases.TC_05_RePortFormatSection2 - Running tests on OS: windows
+16:55:03.161 [main] INFO  TestCases.TC_05_RePortFormatSection2 - Running tests on Browser: chrome
+16:55:25.065 [main] INFO  TestCases.TC_05_RePortFormatSection2 - Launching the ReportFormatSection2
+16:55:25.071 [main] INFO  TestCases.TC_05_RePortFormatSection2 - Open ReportFormatSection
+16:56:30.141 [main] INFO  TestCases.TC_05_RePortFormatSection2 - Running tests on OS: windows
+16:56:30.145 [main] INFO  TestCases.TC_05_RePortFormatSection2 - Running tests on Browser: chrome
+16:56:37.045 [main] INFO  TestCases.TC_05_RePortFormatSection2 - Launching the ReportFormatSection2
+16:56:37.051 [main] INFO  TestCases.TC_05_RePortFormatSection2 - Open ReportFormatSection
+16:57:17.186 [main] INFO  TestCases.TC_05_RePortFormatSection2 - Running tests on OS: windows
+16:57:17.189 [main] INFO  TestCases.TC_05_RePortFormatSection2 - Running tests on Browser: chrome
+16:57:24.080 [main] INFO  TestCases.TC_05_RePortFormatSection2 - Launching the ReportFormatSection2
+16:57:24.086 [main] INFO  TestCases.TC_05_RePortFormatSection2 - Open ReportFormatSection
+17:32:02.959 [main] INFO  TestCases.TC_06_RequestApprove - Running tests on OS: windows
+17:32:02.963 [main] INFO  TestCases.TC_06_RequestApprove - Running tests on Browser: chrome
+17:34:53.215 [main] INFO  TestCases.TC_06_RequestApprove - Running tests on OS: windows
+17:34:53.219 [main] INFO  TestCases.TC_06_RequestApprove - Running tests on Browser: chrome
+17:36:56.868 [main] INFO  TestCases.TC_06_RequestApprove - Running tests on OS: windows
+17:36:56.871 [main] INFO  TestCases.TC_06_RequestApprove - Running tests on Browser: chrome
+17:47:08.877 [main] INFO  TestCases.TC_06_RequestApprove - Running tests on OS: windows
+17:47:08.880 [main] INFO  TestCases.TC_06_RequestApprove - Running tests on Browser: chrome
+17:49:32.860 [main] INFO  TestCases.TC_06_RequestApprove - Running tests on OS: windows
+17:49:32.863 [main] INFO  TestCases.TC_06_RequestApprove - Running tests on Browser: chrome
+12:02:51.459 [main] INFO  TestCases.TC_06_RequestApprove - Running tests on OS: windows
+12:02:51.464 [main] INFO  TestCases.TC_06_RequestApprove - Running tests on Browser: chrome
+16:28:30.065 [main] INFO  TestCases.TC_06_RequestApprove - Running tests on OS: windows
+16:28:30.069 [main] INFO  TestCases.TC_06_RequestApprove - Running tests on Browser: chrome
+16:29:39.427 [main] INFO  TestCases.TC_06_RequestApprove - Running tests on OS: windows
+16:29:39.430 [main] INFO  TestCases.TC_06_RequestApprove - Running tests on Browser: chrome
+17:28:00.885 [main] INFO  TestCases.TC_07_RequestCreation - Running tests on OS: windows
+17:28:00.888 [main] INFO  TestCases.TC_07_RequestCreation - Running tests on Browser: chrome
+17:49:44.884 [main] INFO  TestCases.TC_07_RequestCreation - Running tests on OS: windows

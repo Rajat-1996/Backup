@@ -1,0 +1,61 @@
+16:38:37.397 [main] INFO  TestCases.TC_02_SiteMaster - ****TC_02_SiteMaster*****
+16:38:39.464 [main] INFO  TestCases.TC_02_SiteMaster - Clicked on Title Menu
+17:18:10.584 [main] INFO  TestCases.TC_02_SiteMaster - Running tests on OS: windows
+17:18:10.589 [main] INFO  TestCases.TC_02_SiteMaster - Running tests on Browser: chrome
+17:18:17.794 [main] INFO  TestCases.TC_02_SiteMaster - ****TC_02_SiteMaster*****
+17:18:18.206 [main] INFO  TestCases.TC_02_SiteMaster - Clicked on Title Menu
+17:20:45.687 [main] INFO  TestCases.TC_02_SiteMaster - Running tests on OS: windows
+17:20:45.689 [main] INFO  TestCases.TC_02_SiteMaster - Running tests on Browser: chrome
+17:20:52.552 [main] INFO  TestCases.TC_02_SiteMaster - ****TC_02_SiteMaster*****
+17:20:52.966 [main] INFO  TestCases.TC_02_SiteMaster - Clicked on Title Menu
+17:28:09.716 [main] INFO  TestCases.TC_02_SiteMaster - Running tests on OS: windows
+17:28:09.720 [main] INFO  TestCases.TC_02_SiteMaster - Running tests on Browser: chrome
+16:21:49.498 [main] INFO  TestCases.TC_02_SiteMaster - Running tests on OS: windows
+16:21:49.502 [main] INFO  TestCases.TC_02_SiteMaster - Running tests on Browser: chrome
+16:22:48.798 [main] INFO  TestCases.TC_02_SiteMaster - ****TC_02_SiteMaster*****
+16:22:51.383 [main] INFO  TestCases.TC_02_SiteMaster - Clicked on Masters
+16:22:51.502 [main] INFO  TestCases.TC_02_SiteMaster - Enter the Site Name
+16:22:51.618 [main] INFO  TestCases.TC_02_SiteMaster - click on CheckBox
+16:22:51.731 [main] INFO  TestCases.TC_02_SiteMaster - Click on Save Button
+16:22:51.732 [main] INFO  TestCases.TC_02_SiteMaster - ****The Site is Saved Successfully*****
+16:24:29.439 [main] INFO  TestCases.TC_02_SiteMaster - Running tests on OS: windows
+16:24:29.443 [main] INFO  TestCases.TC_02_SiteMaster - Running tests on Browser: chrome
+16:25:05.578 [main] INFO  TestCases.TC_02_SiteMaster - ****TC_02_SiteMaster*****
+16:25:08.374 [main] INFO  TestCases.TC_02_SiteMaster - Clicked on Masters
+16:25:08.507 [main] INFO  TestCases.TC_02_SiteMaster - Enter the Site Name
+16:25:08.621 [main] INFO  TestCases.TC_02_SiteMaster - click on CheckBox
+16:25:08.724 [main] INFO  TestCases.TC_02_SiteMaster - Click on Save Button
+16:25:08.724 [main] INFO  TestCases.TC_02_SiteMaster - ****The Site is Saved Successfully*****
+16:29:22.460 [main] INFO  TestCases.TC_02_SiteMaster - Running tests on OS: windows
+16:29:22.465 [main] INFO  TestCases.TC_02_SiteMaster - Running tests on Browser: chrome
+16:30:11.830 [main] INFO  TestCases.TC_02_SiteMaster - Running tests on OS: windows
+16:30:11.834 [main] INFO  TestCases.TC_02_SiteMaster - Running tests on Browser: chrome
+16:31:01.165 [main] INFO  TestCases.TC_02_SiteMaster - ****TC_02_SiteMaster*****
+16:31:03.714 [main] INFO  TestCases.TC_02_SiteMaster - Clicked on Masters
+16:31:03.821 [main] INFO  TestCases.TC_02_SiteMaster - Enter the Site Name
+16:31:03.947 [main] INFO  TestCases.TC_02_SiteMaster - click on CheckBox
+16:31:04.051 [main] INFO  TestCases.TC_02_SiteMaster - Click on Save Button
+16:31:04.051 [main] INFO  TestCases.TC_02_SiteMaster - ****The Site is Saved Successfully*****
+16:46:24.272 [main] INFO  TestCases.TC_02_SiteMaster - Running tests on OS: windows
+16:46:24.275 [main] INFO  TestCases.TC_02_SiteMaster - Running tests on Browser: chrome
+16:47:37.985 [main] INFO  TestCases.TC_02_SiteMaster - ****TC_02_SiteMaster*****
+16:47:40.557 [main] INFO  TestCases.TC_02_SiteMaster - Clicked on Masters
+17:10:00.926 [main] INFO  TestCases.TC_02_SiteMaster - Running tests on OS: windows
+17:10:00.928 [main] INFO  TestCases.TC_02_SiteMaster - Running tests on Browser: chrome
+17:10:47.578 [main] INFO  TestCases.TC_02_SiteMaster - ****TC_02_SiteMaster*****
+17:10:52.106 [main] INFO  TestCases.TC_02_SiteMaster - Clicked on Masters
+17:10:54.535 [main] INFO  TestCases.TC_02_SiteMaster - Editing the filled data with New One
+17:10:54.620 [main] INFO  TestCases.TC_02_SiteMaster - click on CheckBox
+17:25:47.237 [main] INFO  TestCases.TC_02_SiteMaster - Running tests on OS: windows
+17:25:47.239 [main] INFO  TestCases.TC_02_SiteMaster - Running tests on Browser: chrome
+17:26:55.922 [main] INFO  TestCases.TC_02_SiteMaster - ****TC_02_SiteMaster*****
+17:26:58.475 [main] INFO  TestCases.TC_02_SiteMaster - Clicked on Masters
+17:27:01.045 [main] INFO  TestCases.TC_02_SiteMaster - Editing the filled data with New One
+17:27:01.116 [main] INFO  TestCases.TC_02_SiteMaster - click on CheckBox
+17:37:35.064 [main] INFO  TestCases.TC_02_SiteMaster - Running tests on OS: windows
+17:37:35.067 [main] INFO  TestCases.TC_02_SiteMaster - Running tests on Browser: chrome
+17:38:15.408 [main] INFO  TestCases.TC_02_SiteMaster - ****TC_02_SiteMaster*****
+17:38:17.978 [main] INFO  TestCases.TC_02_SiteMaster - Clicked on Masters
+17:38:20.211 [main] INFO  TestCases.TC_02_SiteMaster - Editing the filled data with New One
+17:38:20.260 [main] INFO  TestCases.TC_02_SiteMaster - click on CheckBox
+22:23:16.011 [main] INFO  TestCases.TC_03_TestMaster - Running tests on OS: windows

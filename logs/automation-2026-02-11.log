@@ -1,0 +1,60 @@
+12:20:51.947 [main] INFO  TestCases.TC_03_TestMaster - Entering the NumberOfsample
+12:20:52.039 [main] INFO  TestCases.TC_03_TestMaster - clicking the TestEquipment
+12:20:52.169 [main] INFO  TestCases.TC_03_TestMaster - Entering the TestEquipment
+12:20:52.194 [main] INFO  TestCases.TC_03_TestMaster - Click the is cycle checkbox
+12:20:52.289 [main] INFO  TestCases.TC_03_TestMaster - Entering the sample of cycle
+12:20:52.384 [main] INFO  TestCases.TC_03_TestMaster - Entering the test duration
+12:20:52.482 [main] INFO  TestCases.TC_03_TestMaster - Entering the Min Tempearture
+12:20:52.575 [main] INFO  TestCases.TC_03_TestMaster - Entering the Max Tempearture
+12:20:52.671 [main] INFO  TestCases.TC_03_TestMaster - Entering the Min Humidity
+12:20:52.761 [main] INFO  TestCases.TC_03_TestMaster - Entering the Max Humidity
+12:20:52.860 [main] INFO  TestCases.TC_03_TestMaster - Entering the Test Price
+12:20:52.922 [main] INFO  TestCases.TC_03_TestMaster - Selecting the Box Radio Button
+12:20:52.940 [main] INFO  TestCases.TC_03_TestMaster - Clicking the active Checkbox
+12:20:53.003 [main] INFO  TestCases.TC_03_TestMaster - Clicking the Submit Button
+13:07:22.136 [main] INFO  TestCases.TC_03_TestMaster - Running tests on OS: windows
+13:07:22.139 [main] INFO  TestCases.TC_03_TestMaster - Running tests on Browser: chrome
+13:07:31.598 [main] INFO  TestCases.TC_03_TestMaster - ****TC_03_TestMaster****
+13:07:33.900 [main] INFO  TestCases.TC_03_TestMaster - Opening the Test Master
+13:07:34.143 [main] INFO  TestCases.TC_03_TestMaster - Clicking on Edit Button
+13:07:34.260 [main] INFO  TestCases.TC_03_TestMaster - Clicking the dropdown of Product
+13:07:34.394 [main] INFO  TestCases.TC_03_TestMaster - Selecting the value from dropdown
+13:07:34.478 [main] INFO  TestCases.TC_03_TestMaster - Clciking the dropdown of Reason
+13:07:34.622 [main] INFO  TestCases.TC_03_TestMaster - Selecting the value from dropdown
+13:07:34.879 [main] INFO  TestCases.TC_03_TestMaster - Entering the Test Name
+13:07:34.967 [main] INFO  TestCases.TC_03_TestMaster - Entering the SampleType
+13:07:35.084 [main] INFO  TestCases.TC_03_TestMaster - Entering the SampleType
+13:07:35.261 [main] INFO  TestCases.TC_03_TestMaster - Entering the TestMethod
+13:07:35.354 [main] INFO  TestCases.TC_03_TestMaster - Entering the NumberOfsample
+13:07:35.432 [main] INFO  TestCases.TC_03_TestMaster - clicking the TestEquipment
+13:07:35.568 [main] INFO  TestCases.TC_03_TestMaster - Entering the TestEquipment
+13:07:35.600 [main] INFO  TestCases.TC_03_TestMaster - Click the is cycle checkbox
+13:07:35.711 [main] INFO  TestCases.TC_03_TestMaster - Entering the sample of cycle
+13:07:35.809 [main] INFO  TestCases.TC_03_TestMaster - Entering the test duration
+13:07:35.905 [main] INFO  TestCases.TC_03_TestMaster - Entering the Min Tempearture
+13:07:35.997 [main] INFO  TestCases.TC_03_TestMaster - Entering the Max Tempearture
+13:07:36.088 [main] INFO  TestCases.TC_03_TestMaster - Entering the Min Humidity
+13:07:36.182 [main] INFO  TestCases.TC_03_TestMaster - Entering the Max Humidity
+13:07:36.279 [main] INFO  TestCases.TC_03_TestMaster - Entering the Test Price
+13:07:36.342 [main] INFO  TestCases.TC_03_TestMaster - Selecting the Box Radio Button
+13:07:36.361 [main] INFO  TestCases.TC_03_TestMaster - Clicking the active Checkbox
+13:07:36.421 [main] INFO  TestCases.TC_03_TestMaster - Clicking the Submit Button
+13:14:42.143 [main] INFO  TestCases.TC_03_TestMaster - Running tests on OS: windows
+13:14:42.146 [main] INFO  TestCases.TC_03_TestMaster - Running tests on Browser: chrome
+13:14:49.302 [main] INFO  TestCases.TC_03_TestMaster - ****TC_03_TestMaster****
+13:14:49.899 [main] INFO  TestCases.TC_03_TestMaster - Opening the Test Master
+13:14:50.075 [main] INFO  TestCases.TC_03_TestMaster - Clicking on Edit Button
+13:14:50.229 [main] INFO  TestCases.TC_03_TestMaster - Clicking the dropdown of Product
+13:14:50.366 [main] INFO  TestCases.TC_03_TestMaster - Selecting the value from dropdown
+13:14:50.467 [main] INFO  TestCases.TC_03_TestMaster - Clciking the dropdown of Reason
+13:14:50.593 [main] INFO  TestCases.TC_03_TestMaster - Selecting the value from dropdown
+13:14:50.851 [main] INFO  TestCases.TC_03_TestMaster - Entering the Test Name
+13:14:50.930 [main] INFO  TestCases.TC_03_TestMaster - Entering the SampleType
+13:14:51.039 [main] INFO  TestCases.TC_03_TestMaster - Entering the SampleType
+13:14:51.204 [main] INFO  TestCases.TC_03_TestMaster - Entering the TestMethod
+13:14:51.298 [main] INFO  TestCases.TC_03_TestMaster - Entering the NumberOfsample
+13:14:51.378 [main] INFO  TestCases.TC_03_TestMaster - clicking the TestEquipment
+13:14:51.508 [main] INFO  TestCases.TC_03_TestMaster - Entering the TestEquipment
+13:14:51.535 [main] INFO  TestCases.TC_03_TestMaster - Click the is cycle checkbox
+13:14:51.631 [main] INFO  TestCases.TC_03_TestMaster - Entering the sample of cycle
+13:14:51.728 [main] INFO  TestCases.TC_03_TestMaster - Entering the test duration

@@ -1,0 +1,56 @@
+15:53:43.500 [main] INFO  TestCases.TC_04_ReportFormat - Running tests on OS: windows
+15:53:43.512 [main] INFO  TestCases.TC_04_ReportFormat - Running tests on Browser: chrome
+15:53:50.205 [main] INFO  TestCases.TC_04_ReportFormat - ****TC_04_Report Format Started****
+15:53:50.668 [main] INFO  TestCases.TC_04_ReportFormat - Opening ReportFormatMasters
+15:53:50.792 [main] INFO  TestCases.TC_04_ReportFormat - Click to AddNewReportFormat
+15:53:50.932 [main] INFO  TestCases.TC_04_ReportFormat - Clicking the dropdown of Product
+15:53:51.083 [main] INFO  TestCases.TC_04_ReportFormat - Selecting the value from dropdown
+15:53:51.174 [main] INFO  TestCases.TC_04_ReportFormat - Selecting the value from dropdown
+15:58:40.251 [main] INFO  TestCases.TC_04_ReportFormat - Running tests on OS: windows
+15:58:40.255 [main] INFO  TestCases.TC_04_ReportFormat - Running tests on Browser: chrome
+15:58:48.099 [main] INFO  TestCases.TC_04_ReportFormat - ****TC_04_Report Format Started****
+15:58:48.551 [main] INFO  TestCases.TC_04_ReportFormat - Opening ReportFormatMasters
+15:58:48.669 [main] INFO  TestCases.TC_04_ReportFormat - Click to AddNewReportFormat
+15:58:48.804 [main] INFO  TestCases.TC_04_ReportFormat - Clicking the dropdown of Product
+15:58:48.961 [main] INFO  TestCases.TC_04_ReportFormat - Selecting the value from dropdown
+15:58:49.057 [main] INFO  TestCases.TC_04_ReportFormat - Selecting the value from dropdown
+15:58:49.207 [main] INFO  TestCases.TC_04_ReportFormat - Selecting the values from dropdown
+16:02:09.276 [main] INFO  TestCases.TC_04_ReportFormat - Running tests on OS: windows
+16:02:09.279 [main] INFO  TestCases.TC_04_ReportFormat - Running tests on Browser: chrome
+16:02:16.133 [main] INFO  TestCases.TC_04_ReportFormat - ****TC_04_Report Format Started****
+16:02:16.600 [main] INFO  TestCases.TC_04_ReportFormat - Opening ReportFormatMasters
+16:02:16.718 [main] INFO  TestCases.TC_04_ReportFormat - Click to AddNewReportFormat
+16:02:16.810 [main] INFO  TestCases.TC_04_ReportFormat - Clicking the dropdown of Product
+16:02:17.015 [main] INFO  TestCases.TC_04_ReportFormat - Selecting the value from dropdown
+16:02:17.123 [main] INFO  TestCases.TC_04_ReportFormat - Clicking the dropdown of ReasonForRequest
+16:02:17.270 [main] INFO  TestCases.TC_04_ReportFormat - Selecting the values from dropdown
+16:04:06.577 [main] INFO  TestCases.TC_04_ReportFormat - Running tests on OS: windows
+16:04:06.580 [main] INFO  TestCases.TC_04_ReportFormat - Running tests on Browser: chrome
+16:04:13.604 [main] INFO  TestCases.TC_04_ReportFormat - ****TC_04_Report Format Started****
+16:04:14.052 [main] INFO  TestCases.TC_04_ReportFormat - Opening ReportFormatMasters
+16:04:14.168 [main] INFO  TestCases.TC_04_ReportFormat - Click to AddNewReportFormat
+16:04:14.305 [main] INFO  TestCases.TC_04_ReportFormat - Clicking the dropdown of Product
+16:04:14.458 [main] INFO  TestCases.TC_04_ReportFormat - Selecting the value from dropdown
+16:04:14.553 [main] INFO  TestCases.TC_04_ReportFormat - Clicking the dropdown of ReasonForRequest
+16:04:14.696 [main] INFO  TestCases.TC_04_ReportFormat - Selecting the values from dropdown
+16:06:17.464 [main] INFO  TestCases.TC_04_ReportFormat - Running tests on OS: windows
+16:06:17.467 [main] INFO  TestCases.TC_04_ReportFormat - Running tests on Browser: chrome
+16:06:24.413 [main] INFO  TestCases.TC_04_ReportFormat - ****TC_04_Report Format Started****
+16:06:24.890 [main] INFO  TestCases.TC_04_ReportFormat - Opening ReportFormatMasters
+16:06:24.985 [main] INFO  TestCases.TC_04_ReportFormat - Click to AddNewReportFormat
+16:06:25.129 [main] INFO  TestCases.TC_04_ReportFormat - Clicking the dropdown of Product
+16:06:25.286 [main] INFO  TestCases.TC_04_ReportFormat - Selecting the value from dropdown
+16:06:25.387 [main] INFO  TestCases.TC_04_ReportFormat - Clicking the dropdown of ReasonForRequest
+16:06:25.548 [main] INFO  TestCases.TC_04_ReportFormat - Selecting the values from dropdown
+16:06:25.637 [main] INFO  TestCases.TC_04_ReportFormat - Clicking the TestName
+16:06:25.726 [main] INFO  TestCases.TC_04_ReportFormat - Selecting the test from TestName
+16:06:25.909 [main] INFO  TestCases.TC_04_ReportFormat - Entering the Values in Acceptance Criteria
+16:08:34.068 [main] INFO  TestCases.TC_04_ReportFormat - Running tests on OS: windows
+16:08:34.070 [main] INFO  TestCases.TC_04_ReportFormat - Running tests on Browser: chrome
+16:08:40.815 [main] INFO  TestCases.TC_04_ReportFormat - ****TC_04_Report Format Started****
+16:08:41.289 [main] INFO  TestCases.TC_04_ReportFormat - Opening ReportFormatMasters
+16:08:41.412 [main] INFO  TestCases.TC_04_ReportFormat - Click to AddNewReportFormat
+16:08:41.545 [main] INFO  TestCases.TC_04_ReportFormat - Clicking the dropdown of Product
+16:08:41.707 [main] INFO  TestCases.TC_04_ReportFormat - Selecting the value from dropdown
+16:08:41.818 [main] INFO  TestCases.TC_04_ReportFormat - Clicking the dropdown of ReasonForRequest
+16:08:42.027 [main] INFO  TestCases.TC_04_ReportFormat - Selecting the values from dropdown

@@ -1,0 +1,56 @@
+15:43:43.618 [main] INFO  TestCases.TC_04_ReportFormat - Selecting the test from TestName
+15:43:43.887 [main] INFO  TestCases.TC_04_ReportFormat - Entering the Values in Acceptance Criteria
+15:43:44.104 [main] INFO  TestCases.TC_04_ReportFormat - Clicking the Section1
+15:43:44.455 [main] INFO  TestCases.TC_04_ReportFormat - Selecting the Section1 from dropdown
+15:43:44.620 [main] INFO  TestCases.TC_04_ReportFormat - Entering the Sequence Number
+15:43:44.727 [main] INFO  TestCases.TC_04_ReportFormat - Clicking the Row Checkbox
+15:43:44.825 [main] INFO  TestCases.TC_04_ReportFormat - Clicking the Average Button
+15:43:44.954 [main] INFO  TestCases.TC_04_ReportFormat - Clicking the Section 2 Row
+15:43:45.169 [main] INFO  TestCases.TC_04_ReportFormat - Selecting the values from Dropdown
+15:46:41.174 [main] INFO  TestCases.TC_04_ReportFormat - Running tests on OS: windows
+15:46:41.177 [main] INFO  TestCases.TC_04_ReportFormat - Running tests on Browser: chrome
+15:46:51.820 [main] INFO  TestCases.TC_04_ReportFormat - ****TC_04_Report Format Started****
+15:46:52.291 [main] INFO  TestCases.TC_04_ReportFormat - Opening ReportFormatMasters
+15:46:52.401 [main] INFO  TestCases.TC_04_ReportFormat - Click to AddNewReportFormat
+15:46:52.539 [main] INFO  TestCases.TC_04_ReportFormat - Clicking the dropdown of Product
+15:46:52.681 [main] INFO  TestCases.TC_04_ReportFormat - Selecting the value from dropdown
+15:46:52.774 [main] INFO  TestCases.TC_04_ReportFormat - Clicking the dropdown of ReasonForRequest
+15:46:52.923 [main] INFO  TestCases.TC_04_ReportFormat - Selecting the values from dropdown
+15:46:53.013 [main] INFO  TestCases.TC_04_ReportFormat - Clicking the TestName
+15:46:53.161 [main] INFO  TestCases.TC_04_ReportFormat - Selecting the test from TestName
+15:46:53.343 [main] INFO  TestCases.TC_04_ReportFormat - Entering the Values in Acceptance Criteria
+15:46:53.474 [main] INFO  TestCases.TC_04_ReportFormat - Clicking the Section1
+15:46:53.762 [main] INFO  TestCases.TC_04_ReportFormat - Selecting the Section1 from dropdown
+15:46:53.885 [main] INFO  TestCases.TC_04_ReportFormat - Entering the Sequence Number
+15:46:53.951 [main] INFO  TestCases.TC_04_ReportFormat - Clicking the Row Checkbox
+15:46:54.012 [main] INFO  TestCases.TC_04_ReportFormat - Clicking the Average Button
+15:46:54.097 [main] INFO  TestCases.TC_04_ReportFormat - Clicking the Section 2 Row
+15:46:54.232 [main] INFO  TestCases.TC_04_ReportFormat - Selecting the values from Dropdown
+15:46:54.309 [main] INFO  TestCases.TC_04_ReportFormat - Clicking on the Add button
+15:55:05.562 [main] INFO  TestCases.TC_04_ReportFormat - Running tests on OS: windows
+15:55:05.564 [main] INFO  TestCases.TC_04_ReportFormat - Running tests on Browser: chrome
+15:55:12.989 [main] INFO  TestCases.TC_04_ReportFormat - ****TC_04_Report Format Started****
+15:55:13.459 [main] INFO  TestCases.TC_04_ReportFormat - Opening ReportFormatMasters
+15:55:13.568 [main] INFO  TestCases.TC_04_ReportFormat - Click to AddNewReportFormat
+15:55:13.712 [main] INFO  TestCases.TC_04_ReportFormat - Clicking the dropdown of Product
+15:55:13.863 [main] INFO  TestCases.TC_04_ReportFormat - Selecting the value from dropdown
+15:55:13.961 [main] INFO  TestCases.TC_04_ReportFormat - Clicking the dropdown of ReasonForRequest
+15:55:14.117 [main] INFO  TestCases.TC_04_ReportFormat - Selecting the values from dropdown
+15:55:14.199 [main] INFO  TestCases.TC_04_ReportFormat - Clicking the TestName
+15:55:14.393 [main] INFO  TestCases.TC_04_ReportFormat - Selecting the test from TestName
+15:55:14.580 [main] INFO  TestCases.TC_04_ReportFormat - Entering the Values in Acceptance Criteria
+15:55:14.759 [main] INFO  TestCases.TC_04_ReportFormat - Clicking the Section1
+15:55:15.059 [main] INFO  TestCases.TC_04_ReportFormat - Selecting the Section1 from dropdown
+15:55:15.178 [main] INFO  TestCases.TC_04_ReportFormat - Entering the Sequence Number
+15:55:15.242 [main] INFO  TestCases.TC_04_ReportFormat - Clicking the Row Checkbox
+15:55:15.327 [main] INFO  TestCases.TC_04_ReportFormat - Clicking the Average Button
+15:55:15.395 [main] INFO  TestCases.TC_04_ReportFormat - Clicking the Section 2 Row
+15:55:15.549 [main] INFO  TestCases.TC_04_ReportFormat - Selecting the values from Dropdown
+15:55:50.398 [main] INFO  TestCases.TC_04_ReportFormat - Running tests on OS: windows
+15:55:50.401 [main] INFO  TestCases.TC_04_ReportFormat - Running tests on Browser: chrome
+15:55:57.484 [main] INFO  TestCases.TC_04_ReportFormat - ****TC_04_Report Format Started****
+15:55:57.976 [main] INFO  TestCases.TC_04_ReportFormat - Opening ReportFormatMasters
+15:55:58.093 [main] INFO  TestCases.TC_04_ReportFormat - Click to AddNewReportFormat
+15:55:58.236 [main] INFO  TestCases.TC_04_ReportFormat - Clicking the dropdown of Product
+15:55:58.403 [main] INFO  TestCases.TC_04_ReportFormat - Selecting the value from dropdown
+15:55:58.487 [main] INFO  TestCases.TC_04_ReportFormat - Clicking the dropdown of ReasonForRequest

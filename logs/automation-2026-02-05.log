@@ -1,0 +1,50 @@
+23:43:38.354 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+23:43:38.361 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+23:43:38.361 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+23:43:38.368 [main] DEBUG org.apache.poi.ooxml.POIXMLFactory - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+23:43:38.379 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+23:43:38.380 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+23:43:38.381 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+23:43:38.388 [main] DEBUG org.apache.poi.ooxml.POIXMLFactory - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+23:43:38.398 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+23:43:38.399 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+23:43:38.400 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+23:43:38.404 [main] DEBUG org.apache.poi.ooxml.POIXMLFactory - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+13:24:59.869 [main] INFO  TestCases.TC_004_SparkleLogin - Test execution started
+13:26:59.392 [main] INFO  TestCases.TC_004_SparkleLogin - Logger initialized
+13:29:08.507 [main] INFO  TestCases.TC_004_SparkleLogin - Logger initialized
+13:29:16.234 [main] INFO  TestCases.TC_004_SparkleLogin - Application launched
+13:29:16.250 [main] INFO  TestCases.TC_004_SparkleLogin - *****TC_004_SparkleLogin*****
+13:29:27.281 [main] INFO  TestCases.TC_004_SparkleLogin - Browser closed
+22:06:08.972 [main] INFO  TestCases.TC_004_SparkleLogin - Running tests on OS: windows
+22:06:08.975 [main] INFO  TestCases.TC_004_SparkleLogin - Running tests on Browser: chrome
+22:08:25.213 [main] INFO  TestCases.TC_004_SparkleLogin - Running tests on OS: windows
+22:08:25.216 [main] INFO  TestCases.TC_004_SparkleLogin - Running tests on Browser: chrome
+22:08:38.877 [main] INFO  TestCases.TC_004_SparkleLogin - ***** Starting TC_004_SparkleLogin *****
+22:10:43.848 [main] INFO  TestCases.TC_004_SparkleLogin - Running tests on OS: windows
+22:10:43.850 [main] INFO  TestCases.TC_004_SparkleLogin - Running tests on Browser: chrome
+22:10:57.098 [main] INFO  TestCases.TC_004_SparkleLogin - ***** Starting TC_004_SparkleLogin *****
+22:10:57.213 [main] INFO  TestCases.TC_004_SparkleLogin - Entered Username
+22:10:57.266 [main] INFO  TestCases.TC_004_SparkleLogin - Entered Password
+22:10:57.330 [main] INFO  TestCases.TC_004_SparkleLogin - Clicked on Login button
+22:11:19.462 [main] INFO  TestCases.TC_004_SparkleLogin - Clicked on NPI Image
+22:11:19.462 [main] INFO  TestCases.TC_004_SparkleLogin - ***** Finished TC_004_SparkleLogin *****
+23:35:06.332 [main] INFO  TestCases.TC_02_SiteMaster - Running tests on OS: windows
+23:35:06.335 [main] INFO  TestCases.TC_02_SiteMaster - Running tests on Browser: chrome
+23:35:27.939 [main] INFO  TestCases.TC_02_SiteMaster - ****TC_02_SiteMaster*****
+23:48:08.489 [main] INFO  TestCases.TC_01_SparkleLogin - Running tests on OS: windows
+23:48:08.492 [main] INFO  TestCases.TC_01_SparkleLogin - Running tests on Browser: chrome
+23:48:18.961 [main] INFO  TestCases.TC_01_SparkleLogin - ***** Starting TC_004_SparkleLogin *****
+23:48:19.086 [main] INFO  TestCases.TC_01_SparkleLogin - Entered Username
+23:48:19.173 [main] INFO  TestCases.TC_01_SparkleLogin - Entered Password
+23:48:19.263 [main] INFO  TestCases.TC_01_SparkleLogin - Clicked on Login button
+23:48:57.439 [main] INFO  TestCases.TC_01_SparkleLogin - Clicked on NPI Image
+23:48:57.439 [main] INFO  TestCases.TC_01_SparkleLogin - ***** Finished TC_004_SparkleLogin *****
+23:48:58.467 [main] INFO  TestCases.TC_02_SiteMaster - Running tests on OS: windows
+23:48:58.467 [main] INFO  TestCases.TC_02_SiteMaster - Running tests on Browser: chrome
+23:49:11.493 [main] INFO  TestCases.TC_02_SiteMaster - ****TC_02_SiteMaster*****
+23:56:03.671 [main] INFO  TestCases.TC_01_SparkleLogin - Running tests on OS: windows
+23:56:03.674 [main] INFO  TestCases.TC_01_SparkleLogin - Running tests on Browser: chrome
+23:56:16.842 [main] INFO  TestCases.TC_01_SparkleLogin - ***** Starting TC_004_SparkleLogin *****
+23:56:16.972 [main] INFO  TestCases.TC_01_SparkleLogin - Entered Username
+23:56:17.053 [main] INFO  TestCases.TC_01_SparkleLogin - Entered Password

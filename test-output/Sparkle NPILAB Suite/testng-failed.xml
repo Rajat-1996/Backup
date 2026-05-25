@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Sparkle NPILAB Suite]" guice-stage="DEVELOPMENT">
+  <parameter name="os" value="windows"/>
+  <parameter name="browser" value="chrome"/>
+  <test thread-count="5" name="Sparkle Flow Tests(failed)">
+    <classes>
+      <class name="TestCases.TC_02_SiteMaster">
+        <methods>
+          <include name="setup"/>
+          <include name="SiteMaster"/>
+          <include name="tearDown"/>
+        </methods>
+      </class> <!-- TestCases.TC_02_SiteMaster -->
+      <class name="TestCases.TC_01_SparkleLogin">
+        <methods>
+          <include name="Sparkle_Login"/>
+          <include name="setup"/>
+          <include name="tearDown"/>
+        </methods>
+      </class> <!-- TestCases.TC_01_SparkleLogin -->
+    </classes>
+  </test> <!-- Sparkle Flow Tests(failed) -->
+</suite> <!-- Failed suite [Sparkle NPILAB Suite] -->

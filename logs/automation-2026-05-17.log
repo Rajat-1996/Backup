@@ -1,0 +1,57 @@
+16:20:56.364 [main] INFO  TestCases.TC_07_RequestCreation - Running tests on Browser: chrome
+16:23:30.166 [main] INFO  TestCases.TC_07_RequestCreation - Running tests on OS: windows
+16:23:30.171 [main] INFO  TestCases.TC_07_RequestCreation - Running tests on Browser: chrome
+23:12:31.473 [main] INFO  TestCases.TC_01_SparkleLogin - Running tests on OS: windows
+23:12:31.478 [main] INFO  TestCases.TC_01_SparkleLogin - Running tests on Browser: chrome
+23:59:07.246 [main] INFO  TestCases.Amazon_login - Running tests on OS: windows
+23:59:07.250 [main] INFO  TestCases.Amazon_login - Running tests on Browser: chrome
+23:59:12.278 [main] INFO  TestCases.Amazon_login - ***Starting Amazon Login***
+00:01:00.434 [main] INFO  TestCases.Amazon_login - Running tests on OS: windows
+00:01:00.439 [main] INFO  TestCases.Amazon_login - Running tests on Browser: chrome
+00:01:05.278 [main] INFO  TestCases.Amazon_login - ***Starting Amazon Login***
+00:09:30.061 [main] INFO  TestCases.Amazon_login - Running tests on OS: windows
+00:09:30.065 [main] INFO  TestCases.Amazon_login - Running tests on Browser: chrome
+00:09:34.984 [main] INFO  TestCases.Amazon_login - ***Starting Amazon Login***
+00:24:48.881 [main] INFO  TestCases.Amazon_login - Running tests on OS: windows
+00:24:48.885 [main] INFO  TestCases.Amazon_login - Running tests on Browser: chrome
+00:24:55.366 [main] INFO  TestCases.Amazon_login - ***Starting Amazon Login***
+00:25:52.810 [main] INFO  TestCases.Amazon_login - Running tests on OS: windows
+00:25:52.815 [main] INFO  TestCases.Amazon_login - Running tests on Browser: chrome
+00:25:57.680 [main] INFO  TestCases.Amazon_login - ***Starting Amazon Login***
+00:31:49.270 [main] INFO  TestCases.Amazon_login - Running tests on OS: windows
+00:31:49.276 [main] INFO  TestCases.Amazon_login - Running tests on Browser: chrome
+00:31:54.981 [main] INFO  TestCases.Amazon_login - ***Starting Amazon Login***
+00:34:33.332 [main] INFO  TestCases.Amazon_login - Running tests on OS: windows
+00:34:33.336 [main] INFO  TestCases.Amazon_login - Running tests on Browser: chrome
+00:34:38.889 [main] INFO  TestCases.Amazon_login - ***Starting Amazon Login***
+23:02:13.803 [main] INFO  TestCases.Amazon_login - Running tests on OS: windows
+23:02:13.808 [main] INFO  TestCases.Amazon_login - Running tests on Browser: chrome
+23:02:13.808 [main] ERROR TestCases.Amazon_login - Invalid browser name: chrome
+23:04:05.157 [main] INFO  TestCases.Amazon_login - Running tests on OS: windows
+23:04:05.162 [main] INFO  TestCases.Amazon_login - Running tests on Browser: chrome
+23:04:27.222 [main] INFO  TestCases.Amazon_login - ***Starting Amazon Login***
+23:12:00.017 [main] INFO  TestCases.Amazon_login - Running tests on OS: windows
+23:12:00.021 [main] INFO  TestCases.Amazon_login - Running tests on Browser: chrome
+23:12:04.868 [main] INFO  TestCases.Amazon_login - ***Starting Amazon Login***
+23:14:53.921 [main] INFO  TestCases.Amazon_login - Running tests on OS: windows
+23:14:53.925 [main] INFO  TestCases.Amazon_login - Running tests on Browser: chrome
+23:14:59.130 [main] INFO  TestCases.Amazon_login - ***Starting Amazon Login***
+23:09:32.030 [main] INFO  TestCases.AmazonSearch.Amazon_Search - Running tests on OS: windows
+23:09:32.035 [main] INFO  TestCases.AmazonSearch.Amazon_Search - Running tests on Browser: chrome
+23:25:59.486 [main] INFO  TestCases.AmazonSearch.Amazon_Search - Running tests on OS: windows
+23:25:59.490 [main] INFO  TestCases.AmazonSearch.Amazon_Search - Running tests on Browser: chrome
+23:33:04.211 [main] INFO  TestCases.AmazonSearch.Amazon_Search - Running tests on OS: windows
+23:33:04.215 [main] INFO  TestCases.AmazonSearch.Amazon_Search - Running tests on Browser: chrome
+17:07:05.841 [main] INFO  TestCases.AmazonSearch.Amazon_Search - Running tests on OS: windows
+17:07:05.846 [main] INFO  TestCases.AmazonSearch.Amazon_Search - Running tests on Browser: chrome
+17:08:31.926 [main] INFO  TestCases.AmazonSearch.Amazon_Search - Running tests on OS: windows
+17:08:31.935 [main] INFO  TestCases.AmazonSearch.Amazon_Search - Running tests on Browser: chrome
+17:14:29.314 [main] INFO  TestCases.AmazonSearch.Amazon_Search - Running tests on OS: windows
+17:14:29.319 [main] INFO  TestCases.AmazonSearch.Amazon_Search - Running tests on Browser: chrome
+17:55:51.529 [main] INFO  TestCases.AmazonSearch.Amazon_Search - Running tests on OS: windows
+17:55:51.534 [main] INFO  TestCases.AmazonSearch.Amazon_Search - Running tests on Browser: chrome
+17:59:40.816 [main] INFO  TestCases.AmazonSearch.Amazon_Search - Running tests on OS: windows
+17:59:40.820 [main] INFO  TestCases.AmazonSearch.Amazon_Search - Running tests on Browser: chrome
+18:01:36.831 [main] INFO  TestCases.AmazonSearch.Amazon_Search - Running tests on OS: windows
+18:01:36.836 [main] INFO  TestCases.AmazonSearch.Amazon_Search - Running tests on Browser: chrome
+18:08:04.344 [main] INFO  TestCases.AmazonSearch.Amazon_Search - Running tests on OS: windows
