@@ -1,0 +1,16 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+
+<suite name="Sparkle NPILAB Suite" verbose="1">
+
+    <!-- Optional parameters -->
+    <parameter name="os" value="windows"/>
+    <parameter name="browser" value="chrome"/>
+
+    <test name="Sparkle Flow Tests">
+        <classes>
+            <class name="TestCases.TC_01_SparkleLogin"/>
+            <class name="TestCases.TC_02_SiteMaster"/>
+        </classes>
+    </test>
+
+</suite>
